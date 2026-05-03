@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+
+# Local datasets and outputs
+traffic_dataset.csv
+sim_results.csv
+
+# Trained artifacts (sensitive/large)
+saved_model/
+
+# Secrets
+.env
+*.env

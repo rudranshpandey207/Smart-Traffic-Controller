@@ -1,0 +1,11 @@
+streamlit
+numpy
+pandas
+matplotlib
+plotly
+scikit-fuzzy
+scipy
+networkx
+tensorflow
+scikit-learn
+joblib
